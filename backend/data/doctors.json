@@ -1,0 +1,182 @@
+[
+    {
+        "id": 1,
+        "name": "Dr. Anita Sharma",
+        "specialty": "Gynecologist",
+        "specialtyPu": "ਔਰਤਾਂ ਦੇ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "Rampur PHC",
+        "rating": 4.8,
+        "exp": "10 Yrs"
+    },
+    {
+        "id": 2,
+        "name": "Dr. Rajesh Kumar",
+        "specialty": "General Physician",
+        "specialtyPu": "ਆਮ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "Tele-Consult",
+        "rating": 4.5,
+        "exp": "8 Yrs"
+    },
+    {
+        "id": 3,
+        "name": "Dr. Vikram Singh",
+        "specialty": "Pediatrician",
+        "specialtyPu": "ਬੱਚਿਆਂ ਦੇ ਮਾਹਿਰ",
+        "location": "District Hospital",
+        "rating": 4.9,
+        "exp": "15 Yrs"
+    },
+    {
+        "id": 4,
+        "name": "Dr. Meera Patel",
+        "specialty": "Dermatologist",
+        "specialtyPu": "ਚਮੜੀ ਦੇ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "Tele-Consult",
+        "rating": 4.7,
+        "exp": "6 Yrs"
+    },
+    {
+        "id": 5,
+        "name": "Dr. S.K. Gupta",
+        "specialty": "Cardiologist",
+        "specialtyPu": "ਦਿਲ ਦੇ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "City Hospital",
+        "rating": 5.0,
+        "exp": "20 Yrs"
+    },
+    {
+        "id": 6,
+        "name": "Dr. Preeti Kaur",
+        "specialty": "Dentist",
+        "specialtyPu": "ਦੰਦਾਂ ਦੇ ਡਾਕਟਰ",
+        "location": "Rampur PHC",
+        "rating": 4.6,
+        "exp": "5 Yrs"
+    },
+    {
+        "id": 7,
+        "name": "Dr. H.S. Brar",
+        "specialty": "Orthopedic",
+        "specialtyPu": "ਹੱਡੀਆਂ ਦੇ ਡਾਕਟਰ",
+        "location": "District Hospital",
+        "rating": 4.8,
+        "exp": "12 Yrs"
+    },
+    {
+        "id": 8,
+        "name": "Dr. Emily John",
+        "specialty": "Psychiatrist",
+        "specialtyPu": "ਮਨੋਵਿਗਿਆਨੀ",
+        "location": "Tele-Consult",
+        "rating": 4.9,
+        "exp": "9 Yrs"
+    },
+    {
+        "id": 9,
+        "name": "Dr. Rohan Verma",
+        "specialty": "ENT Specialist",
+        "specialtyPu": "ਕੰਨ ਨੱਕ ਗਲੇ ਦੇ ਮਾਹਿਰ",
+        "location": "City Clinic",
+        "rating": 4.4,
+        "exp": "7 Yrs"
+    },
+    {
+        "id": 10,
+        "name": "Dr. Kavita Reddy",
+        "specialty": "General Physician",
+        "specialtyPu": "ਆਮ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "Sohana Clinic",
+        "rating": 4.3,
+        "exp": "4 Yrs"
+    },
+    {
+        "id": 11,
+        "name": "Dr. Manoj Joshi",
+        "specialty": "Ayurvedic Doctor",
+        "specialtyPu": "ਆਯੁਰਵੈਦਿਕ ਡਾਕਟਰ",
+        "location": "Ayush Kendra",
+        "rating": 4.7,
+        "exp": "18 Yrs"
+    },
+    {
+        "id": 12,
+        "name": "Dr. Simran Dhillon",
+        "specialty": "Nutritionist",
+        "specialtyPu": "ਖੁਰਾਕ ਮਾਹਿਰ",
+        "location": "Tele-Consult",
+        "rating": 4.8,
+        "exp": "6 Yrs"
+    },
+    {
+        "id": 13,
+        "name": "Dr. A.K. Tiwari",
+        "specialty": "Pulmonologist",
+        "specialtyPu": "ਫੇਫੜਿਆਂ ਦੇ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "District Hospital",
+        "rating": 4.9,
+        "exp": "22 Yrs"
+    },
+    {
+        "id": 14,
+        "name": "Dr. Neha Gupta",
+        "specialty": "Ophthalmologist",
+        "specialtyPu": "ਅੱਖਾਂ ਦੇ ਡਾਕਟਰ",
+        "location": "Eye Center",
+        "rating": 4.6,
+        "exp": "8 Yrs"
+    },
+    {
+        "id": 15,
+        "name": "Dr. Baldev Singh",
+        "specialty": "Veterinary",
+        "specialtyPu": "ਪਸ਼ੂਆਂ ਦੇ ਡਾਕਟਰ",
+        "location": "Village Vet Clinic",
+        "rating": 4.5,
+        "exp": "14 Yrs"
+    },
+    {
+        "id": 16,
+        "name": "Dr. Priya Malhotra",
+        "specialty": "Homeopathy",
+        "specialtyPu": "ਹੋਮੀਓਪੈਥੀ ਡਾਕਟਰ",
+        "location": "Homeo Clinic",
+        "rating": 4.4,
+        "exp": "10 Yrs"
+    },
+    {
+        "id": 17,
+        "name": "Dr. Rakesh Sethi",
+        "specialty": "Neurologist",
+        "specialtyPu": "ਨਸਾਂ ਦੇ ਡਾਕਟਰ",
+        "location": "City Hospital",
+        "rating": 5.0,
+        "exp": "25 Yrs"
+    },
+    {
+        "id": 18,
+        "name": "Dr. Anjali Deshmukh",
+        "specialty": "Gynecologist",
+        "specialtyPu": "ਔਰਤਾਂ ਦੇ ਰੋਗਾਂ ਦੇ ਮਾਹਿਰ",
+        "location": "Tele-Consult",
+        "rating": 4.7,
+        "exp": "11 Yrs"
+    },
+    {
+        "id": 19,
+        "name": "Dr. Tarun Mehta",
+        "specialty": "Physiotherapist",
+        "specialtyPu": "ਫਿਜ਼ੀਓਥੈਰੇਪਿਸਟ",
+        "location": "Rehab Center",
+        "rating": 4.6,
+        "exp": "7 Yrs"
+    },
+    {
+        "id": 20,
+        "name": "Dr. Suman Rao",
+        "specialty": "Endocrinologist",
+        "specialtyPu": "ਸ਼ੂਗਰ ਰੋਗ ਮਾਹਿਰ",
+        "location": "District Hospital",
+        "rating": 4.9,
+        "exp": "16 Yrs"
+    }
+]

@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #FF9933;
+  --color-brand-white: #FFFFFF;
+  --color-brand-green: #138808;
+  --color-brand-navy: #000080;
+
+  --animate-fade-in: fadeIn 0.5s ease-out;
+  --animate-slide-up: slideUp 0.5s ease-out;
+
+  @keyframes fadeIn {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slideUp {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #f8fafc;
+  /* slate-50 equivalent */
+  color: #0f172a;
+  /* slate-900 equivalent */
+  /* Subtle Indian Tri-color Gradient Background */
+  background: linear-gradient(180deg, rgba(255, 153, 51, 0.05) 0%, rgba(255, 255, 255, 0.8) 40%, rgba(19, 136, 8, 0.05) 100%);
+  min-height: 100vh;
+}
+
+@layer utilities {
+  .hover-card {
+    transition-property: all;
+    transition-duration: 300ms;
+  }
+
+  .hover-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    background-image: linear-gradient(to bottom right, #ffffff, #fff7ed);
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1770237006633,
+    "doctorId": 1,
+    "patientName": "Rino",
+    "date": "2026-02-04",
+    "type": "In-Person",
+    "status": "Confirmed"
+  },
+  {
+    "id": 1770256539300,
+    "doctorId": 2,
+    "patientName": "rijo",
+    "date": "2026-02-05",
+    "time": "10:30 AM",
+    "type": "In-Person",
+    "status": "Confirmed"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Singh",
+    "email": "arjun@example.com",
+    "password": "password123",
+    "role": "patient"
+  },
+  {
+    "id": 1770236976591,
+    "name": "Rino",
+    "email": "ringlerino6@gmail.com",
+    "password": "Appu22004",
+    "role": "patient"
+  },
+  {
+    "id": 1770243764342,
+    "name": "rijo",
+    "email": "ringlerij4@gmail.com",
+    "password": "RIjo@2004",
+    "role": "patient"
+  }
+]

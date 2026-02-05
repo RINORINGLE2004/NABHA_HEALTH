@@ -1,0 +1,502 @@
+[
+    {
+        "id": 1,
+        "name": "Paracetamol 500mg",
+        "namePu": "ਪੈਰਾਸੀਟਾਮੋਲ",
+        "stock": 500,
+        "batch": "B123",
+        "expiry": "2026-05",
+        "category": "Fever",
+        "status": "In Stock"
+    },
+    {
+        "id": 2,
+        "name": "Amoxicillin 250mg",
+        "namePu": "ਐਮੋਕਸੀਸਿਲਿਨ",
+        "stock": 120,
+        "batch": "A456",
+        "expiry": "2025-11",
+        "category": "Antibiotic",
+        "status": "Low Stock"
+    },
+    {
+        "id": 3,
+        "name": "Insulin (Lantus)",
+        "namePu": "ਇਨਸੁਲਿਨ",
+        "stock": 10,
+        "batch": "I789",
+        "expiry": "2024-12",
+        "category": "Diabetes",
+        "status": "Critical"
+    },
+    {
+        "id": 4,
+        "name": "Cetirizine 10mg",
+        "namePu": "ਸੇਟਿਰਿਜ਼ੀਨ",
+        "stock": 800,
+        "batch": "C101",
+        "expiry": "2027-01",
+        "category": "Allergy",
+        "status": "In Stock"
+    },
+    {
+        "id": 5,
+        "name": "Metformin 500mg",
+        "namePu": "ਮੈਟਫਾਰਮਿਨ",
+        "stock": 45,
+        "batch": "M202",
+        "expiry": "2026-06",
+        "category": "Diabetes",
+        "status": "In Stock"
+    },
+    {
+        "id": 6,
+        "name": "Ibuprofen 400mg",
+        "namePu": "ਆਈਬਿਊਪਰੋਫ਼ੈਨ",
+        "stock": 300,
+        "batch": "IB303",
+        "expiry": "2026-02",
+        "category": "Pain",
+        "status": "In Stock"
+    },
+    {
+        "id": 7,
+        "name": "ORS Sachet",
+        "namePu": "ਓ.ਆਰ.ਐਸ",
+        "stock": 1000,
+        "batch": "O404",
+        "expiry": "2028-01",
+        "category": "Dehydration",
+        "status": "In Stock"
+    },
+    {
+        "id": 8,
+        "name": "Aspirin 75mg",
+        "namePu": "ਐਸਪਰੀਨ",
+        "stock": 200,
+        "batch": "AS505",
+        "expiry": "2025-09",
+        "category": "Heart",
+        "status": "In Stock"
+    },
+    {
+        "id": 9,
+        "name": "Azithromycin 500mg",
+        "namePu": "ਅਜ਼ੀਥਰੋਮਾਈਸਿਨ",
+        "stock": 50,
+        "batch": "AZ606",
+        "expiry": "2025-03",
+        "category": "Antibiotic",
+        "status": "Low Stock"
+    },
+    {
+        "id": 10,
+        "name": "Vitamin C",
+        "namePu": "ਵਿਟਾਮਿਨ ਸੀ",
+        "stock": 600,
+        "batch": "V707",
+        "expiry": "2026-12",
+        "category": "Supplement",
+        "status": "In Stock"
+    },
+    {
+        "id": 11,
+        "name": "Pantoprazole 40mg",
+        "namePu": "ਪੈਂਟੋਪਰਾਜ਼ੋਲ",
+        "stock": 150,
+        "batch": "P808",
+        "expiry": "2026-08",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 12,
+        "name": "Dolo 650",
+        "namePu": "ਡੋਲੋ 650",
+        "stock": 80,
+        "batch": "D909",
+        "expiry": "2025-07",
+        "category": "Fever",
+        "status": "Low Stock"
+    },
+    {
+        "id": 13,
+        "name": "Cough Syrup (Benadryl)",
+        "namePu": "ਖੰਘ ਦੀ ਦਵਾਈ",
+        "stock": 30,
+        "batch": "CS111",
+        "expiry": "2025-02",
+        "category": "Cough",
+        "status": "Critical"
+    },
+    {
+        "id": 14,
+        "name": "Betadine Ointment",
+        "namePu": "ਬੀਟਾਡੀਨ",
+        "stock": 100,
+        "batch": "BO222",
+        "expiry": "2027-04",
+        "category": "Antiseptic",
+        "status": "In Stock"
+    },
+    {
+        "id": 15,
+        "name": "Digene Gel",
+        "namePu": "ਡਾਇਜੀਨ",
+        "stock": 75,
+        "batch": "DG333",
+        "expiry": "2026-10",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 16,
+        "name": "Vicks Vaporub",
+        "namePu": "ਵਿਕਸ",
+        "stock": 200,
+        "batch": "VK444",
+        "expiry": "2028-05",
+        "category": "Cold/Flu",
+        "status": "In Stock"
+    },
+    {
+        "id": 17,
+        "name": "Combiflam",
+        "namePu": "ਕੋਮਬੀਫਲੈਮ",
+        "stock": 400,
+        "batch": "CF555",
+        "expiry": "2026-11",
+        "category": "Pain",
+        "status": "In Stock"
+    },
+    {
+        "id": 18,
+        "name": "Dettol Liquid 100ml",
+        "namePu": "ਡੈਟੋਲ",
+        "stock": 90,
+        "batch": "DT666",
+        "expiry": "2027-08",
+        "category": "Antiseptic",
+        "status": "In Stock"
+    },
+    {
+        "id": 19,
+        "name": "Band-Aid Strip",
+        "namePu": "ਪੱਟੀ",
+        "stock": 1000,
+        "batch": "BS777",
+        "expiry": "2030-01",
+        "category": "First Aid",
+        "status": "In Stock"
+    },
+    {
+        "id": 20,
+        "name": "Omeprazole 20mg",
+        "namePu": "ਓਮੇਪਰਾਜ਼ੋਲ",
+        "stock": 180,
+        "batch": "OM888",
+        "expiry": "2026-03",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 21,
+        "name": "Atorvastatin 10mg",
+        "namePu": "ਐਟੋਰਵਾਸਟੇਟਿਨ",
+        "stock": 60,
+        "batch": "AT999",
+        "expiry": "2025-06",
+        "category": "Heart",
+        "status": "In Stock"
+    },
+    {
+        "id": 22,
+        "name": "Losartan 50mg",
+        "namePu": "ਲੋਸਾਰਟਨ",
+        "stock": 55,
+        "batch": "LS000",
+        "expiry": "2025-12",
+        "category": "Heart",
+        "status": "Low Stock"
+    },
+    {
+        "id": 23,
+        "name": "Amlodipine 5mg",
+        "namePu": "ਐਮਲੋਡੀਪੀਨ",
+        "stock": 120,
+        "batch": "AM111",
+        "expiry": "2026-09",
+        "category": "Heart",
+        "status": "In Stock"
+    },
+    {
+        "id": 24,
+        "name": "Ranitidine 150mg",
+        "namePu": "ਰੈਨੀਟੀਡੀਨ",
+        "stock": 250,
+        "batch": "RN222",
+        "expiry": "2026-04",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 25,
+        "name": "Levocetirizine",
+        "namePu": "ਲੇਵੋਸੇਟਿਰਿਜ਼ੀਨ",
+        "stock": 300,
+        "batch": "LV333",
+        "expiry": "2027-02",
+        "category": "Allergy",
+        "status": "In Stock"
+    },
+    {
+        "id": 26,
+        "name": "Calcium Sandoz",
+        "namePu": "ਕੈਲਸ਼ੀਅਮ",
+        "stock": 100,
+        "batch": "CS444",
+        "expiry": "2026-11",
+        "category": "Supplement",
+        "status": "In Stock"
+    },
+    {
+        "id": 27,
+        "name": "Iron Folic Acid",
+        "namePu": "ਆਇਰਨ ਦੀ ਗੋਲੀ",
+        "stock": 500,
+        "batch": "IF555",
+        "expiry": "2026-01",
+        "category": "Supplement",
+        "status": "In Stock"
+    },
+    {
+        "id": 28,
+        "name": "Volini Spray",
+        "namePu": "ਵੋਲਿਨੀ ਸਪਰੇਅ",
+        "stock": 85,
+        "batch": "VS666",
+        "expiry": "2027-06",
+        "category": "Pain",
+        "status": "In Stock"
+    },
+    {
+        "id": 29,
+        "name": "Moov Ointment",
+        "namePu": "ਮੂਵ",
+        "stock": 95,
+        "batch": "MV777",
+        "expiry": "2027-09",
+        "category": "Pain",
+        "status": "In Stock"
+    },
+    {
+        "id": 30,
+        "name": "Salbutamol Inhaler",
+        "namePu": "ਸਾਹ ਲੈਣ ਵਾਲਾ ਪੰਪ",
+        "stock": 20,
+        "batch": "SI888",
+        "expiry": "2025-05",
+        "category": "Asthma",
+        "status": "Critical"
+    },
+    {
+        "id": 31,
+        "name": "Norflox 400",
+        "namePu": "ਨੌਰਫਲੋਕਸ",
+        "stock": 70,
+        "batch": "NF999",
+        "expiry": "2026-07",
+        "category": "Antibiotic",
+        "status": "In Stock"
+    },
+    {
+        "id": 32,
+        "name": "Ciplox Eye Drops",
+        "namePu": "ਅੱਖਾਂ ਦੇ ਡ੍ਰੌਪਸ",
+        "stock": 65,
+        "batch": "CD000",
+        "expiry": "2025-08",
+        "category": "Eye Care",
+        "status": "Low Stock"
+    },
+    {
+        "id": 33,
+        "name": "Ecosprin 75",
+        "namePu": "ਇਕੋਸਪ੍ਰਿਨ",
+        "stock": 140,
+        "batch": "EC111",
+        "expiry": "2026-05",
+        "category": "Heart",
+        "status": "In Stock"
+    },
+    {
+        "id": 34,
+        "name": "Shelcal 500",
+        "namePu": "ਸ਼ੈਲਕਲ",
+        "stock": 110,
+        "batch": "SC222",
+        "expiry": "2027-03",
+        "category": "Supplement",
+        "status": "In Stock"
+    },
+    {
+        "id": 35,
+        "name": "Becosules",
+        "namePu": "ਬੀਕੋਸੂਲਸ",
+        "stock": 200,
+        "batch": "BC333",
+        "expiry": "2026-12",
+        "category": "Supplement",
+        "status": "In Stock"
+    },
+    {
+        "id": 36,
+        "name": "Crocin 650",
+        "namePu": "ਕਰੋਸਿਨ",
+        "stock": 400,
+        "batch": "CR444",
+        "expiry": "2027-10",
+        "category": "Fever",
+        "status": "In Stock"
+    },
+    {
+        "id": 37,
+        "name": "Disprin",
+        "namePu": "ਡਿਸਪ੍ਰੀਨ",
+        "stock": 500,
+        "batch": "DP555",
+        "expiry": "2026-04",
+        "category": "Pain",
+        "status": "In Stock"
+    },
+    {
+        "id": 38,
+        "name": "Electral Powder",
+        "namePu": "ਇਲੈਕਟ੍ਰਾਲ",
+        "stock": 600,
+        "batch": "EL666",
+        "expiry": "2028-02",
+        "category": "Dehydration",
+        "status": "In Stock"
+    },
+    {
+        "id": 39,
+        "name": "Thermometer (Digital)",
+        "namePu": "ਥਰਮਾਮੀਟਰ",
+        "stock": 15,
+        "batch": "TH777",
+        "expiry": "N/A",
+        "category": "Equipment",
+        "status": "Low Stock"
+    },
+    {
+        "id": 40,
+        "name": "Pulse Oximeter",
+        "namePu": "ਆਕਸੀਮੀਟਰ",
+        "stock": 5,
+        "batch": "PO888",
+        "expiry": "N/A",
+        "category": "Equipment",
+        "status": "Critical"
+    },
+    {
+        "id": 41,
+        "name": "Face Mask (N95)",
+        "namePu": "ਮਾਸਕ",
+        "stock": 1000,
+        "batch": "FM999",
+        "expiry": "N/A",
+        "category": "Safety",
+        "status": "In Stock"
+    },
+    {
+        "id": 42,
+        "name": "Hand Sanitizer 500ml",
+        "namePu": "ਸੈਨੀਟਾਈਜ਼ਰ",
+        "stock": 150,
+        "batch": "HS000",
+        "expiry": "2026-06",
+        "category": "Safety",
+        "status": "In Stock"
+    },
+    {
+        "id": 43,
+        "name": "Cotton Roll 500g",
+        "namePu": "ਰੂੰ",
+        "stock": 80,
+        "batch": "CR111",
+        "expiry": "N/A",
+        "category": "First Aid",
+        "status": "In Stock"
+    },
+    {
+        "id": 44,
+        "name": "Soframycin Cream",
+        "namePu": "ਸੋਫਰਾਮਾਈਸਿਨ",
+        "stock": 120,
+        "batch": "SC222",
+        "expiry": "2026-09",
+        "category": "Antiseptic",
+        "status": "In Stock"
+    },
+    {
+        "id": 45,
+        "name": "Burnol",
+        "namePu": "ਬਰਨੋਲ",
+        "stock": 60,
+        "batch": "BN333",
+        "expiry": "2027-05",
+        "category": "First Aid",
+        "status": "Low Stock"
+    },
+    {
+        "id": 46,
+        "name": "Gas-O-Fast",
+        "namePu": "ਗੈਸ-ਓ-ਫਾਸਟ",
+        "stock": 300,
+        "batch": "GF444",
+        "expiry": "2026-08",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 47,
+        "name": "Eno Sachet",
+        "namePu": "ਈਨੋ",
+        "stock": 500,
+        "batch": "EN555",
+        "expiry": "2026-11",
+        "category": "Gastric",
+        "status": "In Stock"
+    },
+    {
+        "id": 48,
+        "name": "Benadryl Cough Formula",
+        "namePu": "ਬੇਨਾਡ੍ਰਿਲ",
+        "stock": 40,
+        "batch": "BC666",
+        "expiry": "2025-10",
+        "category": "Cough",
+        "status": "Low Stock"
+    },
+    {
+        "id": 49,
+        "name": "D'Cold Total",
+        "namePu": "ਡੀ-ਕੋਲਡ",
+        "stock": 180,
+        "batch": "DC777",
+        "expiry": "2026-01",
+        "category": "Cold/Flu",
+        "status": "In Stock"
+    },
+    {
+        "id": 50,
+        "name": "Pregnancy Test Kit",
+        "namePu": "ਪ੍ਰੈਗਨੈਂਸੀ ਕਿੱਟ",
+        "stock": 100,
+        "batch": "PK888",
+        "expiry": "2026-04",
+        "category": "Diagnostic",
+        "status": "In Stock"
+    }
+]
